@@ -52,5 +52,59 @@
     "title": "5 промптов для бизнеса: шаблоны copy-paste",
     "keyword": "ПРОМПТ",
     "created_at": "2026-07-01T09:27:45.360291"
+  },
+  "lead_test_pdf_v2": {
+    "filename": "lead_test_pdf_v2.pdf",
+    "title": "5 AI-инструментов для бизнеса",
+    "keyword": "ТЕСТ",
+    "created_at": "2026-07-02T03:59:52.037795"
+  },
+  "lead_test_pdf_v3": {
+    "filename": "lead_test_pdf_v3.pdf",
+    "title": "5 AI-инструментов для бизнеса в 2026",
+    "keyword": "ТЕСТ",
+    "created_at": "2026-07-02T04:11:32.739048"
+  },
+  "lead_test_pdf_v4": {
+    "filename": "lead_test_pdf_v4.pdf",
+    "title": "5 AI-инструментов для бизнеса в 2026",
+    "keyword": "ТЕСТ",
+    "created_at": "2026-07-02T04:19:17.064643"
+  },
+  "lead_test_pdf_v5": {
+    "filename": "lead_test_pdf_v5.pdf",
+    "title": "5 AI-инструментов для бизнеса в 2026",
+    "keyword": "ТЕСТ",
+    "created_at": "2026-07-02T04:28:21.239127"
+  },
+  "lead_test_pdf_v6": {
+    "filename": "lead_test_pdf_v6.pdf",
+    "title": "5 AI-инструментов для бизнеса в 2026",
+    "keyword": "ТЕСТ",
+    "created_at": "2026-07-02T04:31:58.840394"
+  },
+  "lead_test_pdf_v7": {
+    "filename": "lead_test_pdf_v7.pdf",
+    "title": "5 AI-инструментов для бизнеса в 2026",
+    "keyword": "ТЕСТ",
+    "created_at": "2026-07-02T04:35:25.189998"
+  },
+  "lead_test_pdf_v8": {
+    "filename": "lead_test_pdf_v8.pdf",
+    "title": "5 AI-инструментов для бизнеса в 2026",
+    "keyword": "ТЕСТ",
+    "created_at": "2026-07-02T04:37:00.973583"
+  },
+  "lead_agents24": {
+    "filename": "lead_agents24.pdf",
+    "title": "7 AI-инструментов которые работают за тебя 24/7",
+    "keyword": "АГЕНТЫ",
+    "created_at": "2026-07-02T05:18:23.572324"
+  },
+  "lead_dolya": {
+    "filename": "lead_dolya.pdf",
+    "title": "OpenAI под контролем государства: что это значит для вашего бизнеса",
+    "keyword": "ДОЛЯ",
+    "created_at": "2026-07-03T22:59:52.660483"
   }
 }
