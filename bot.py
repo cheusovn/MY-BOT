@@ -1431,7 +1431,7 @@ def start_kb(uid: str = None):
     # прогресс, рейтинг, магазин опыта) и партнёрский «подарок» (вёл на чужого
     # бота — утечка лида) убраны с продающего пути, чтобы не распылять внимание.
     return InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="🎓 Начать бесплатно — 2 дня курса", callback_data="day1")],
+        [InlineKeyboardButton(text="🎓 Начать Обучение - 2 дня бесплатно", callback_data="day1")],
         [
             InlineKeyboardButton(text="💰 Тарифы", callback_data="tariffs"),
             InlineKeyboardButton(text="🏆 Отзывы", callback_data="results"),
@@ -2222,7 +2222,7 @@ async def cb_author(call: CallbackQuery):
         "как всё устроено. Платить ничего не нужно 👇"
     )
     await show_img(call, "author_card.jpg", text, InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="🎓 Начать бесплатно — 2 дня", callback_data="day1")],
+        [InlineKeyboardButton(text="🎓 Начать Обучение - 2 дня бесплатно", callback_data="day1")],
         [InlineKeyboardButton(text="📣 Бесплатный канал — гайды", url=CHANNEL_LINK)],
         [InlineKeyboardButton(text="💬 Написать Николаю", url=f"https://t.me/{MANAGER.lstrip('@')}")],
         [InlineKeyboardButton(text="🏠 Главное меню", callback_data="menu")],
@@ -4483,7 +4483,7 @@ CAMPAIGN_KBS = {
         [InlineKeyboardButton(text="✅ Уже прошёл → к тарифам", callback_data="tariffs")],
     ]),
     "tariffs": lambda: InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="🎓 Начать бесплатно", callback_data="day1")],
+        [InlineKeyboardButton(text="🎓 Начать Обучение - 2 дня бесплатно", callback_data="day1")],
         [InlineKeyboardButton(text="💰 Выбрать тариф", callback_data="tariffs")],
     ]),
     "checkout": lambda: InlineKeyboardMarkup(inline_keyboard=[
@@ -4816,7 +4816,7 @@ async def follow_up_scheduler():
                             "Без карты, без обязательств.\n"
                             "Посмотришь — и сам решишь 👇",
                             InlineKeyboardMarkup(inline_keyboard=[
-                                [InlineKeyboardButton(text="🎓 Начать бесплатно", callback_data="day1")],
+                                [InlineKeyboardButton(text="🎓 Начать Обучение - 2 дня бесплатно", callback_data="day1")],
                                 [InlineKeyboardButton(text="💰 К тарифам", callback_data="tariffs")],
                             ]), "fu_t1")
                         continue
