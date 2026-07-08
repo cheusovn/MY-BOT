@@ -5138,40 +5138,18 @@ async def _start_healthcheck():
         from aiohttp import web
         port = int(os.environ.get("HEALTH_PORT", "80"))
 
-        # Директория со статическими файлами сайта (my-website)
-        STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
-
         async def health(_request):
             return web.json_response({"ok": True, "ts": int(now_ts()), "users": len(users)})
 
-        async def serve_static(request):
-            path = request.match_info.get("path", "")
-            if not path or path == "/":
-                path = "index.html"
-            file_path = os.path.join(STATIC_DIR, path.lstrip("/"))
-            # Защита от path traversal
-            real = os.path.realpath(file_path)
-            if not real.startswith(os.path.realpath(STATIC_DIR)):
-                raise web.HTTPForbidden()
-            if os.path.isfile(real):
-                return web.FileResponse(real)
-            raise web.HTTPNotFound()
-
         app = web.Application()
+        app.router.add_get("/", health)
         app.router.add_get("/health", health)
-        if os.path.isdir(STATIC_DIR):
-            app.router.add_get("/", serve_static)
-            app.router.add_get("/{path:.*}", serve_static)
-            logging.info(f"Static site will be served from {STATIC_DIR}")
-        else:
-            app.router.add_get("/", health)
-            logging.warning(f"Static dir not found: {STATIC_DIR}, serving healthcheck on /")
 
         runner = web.AppRunner(app)
         await runner.setup()
         site = web.TCPSite(runner, "0.0.0.0", port)
         await site.start()
-        logging.info(f"Web server (site + healthcheck) listening on :{port}")
+        logging.info(f"Healthcheck + webhook listening on :{port}")
         return runner
     except OSError as e:
         logging.warning(f"Healthcheck not started: {e}")
